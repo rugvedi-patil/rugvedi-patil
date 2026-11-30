@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hey, I'm Rugvedi 👋
 
-<!--
-**rugvedi-patil/rugvedi-patil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity graduate building practical tools for defensive security, digital forensics and AI security.
 
-Here are some ideas to get you started:
+[![GitHub contribution streak](https://streak-stats.demolab.com?user=rugvedi-patil&theme=github-dark&hide_border=false&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF)](https://github.com/rugvedi-patil)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Selected projects
+
+| Project | Focus |
+| --- | --- |
+| [Log Redactor](https://log-redactor.vercel.app) | Credential and personal data redaction in structured logs |
+| [Email Triage](https://github.com/rugvedi-patil/email-triage) | Explainable suspicious email analysis |
+| [Aasha](https://github.com/rugvedi-patil/aasha) | Digital safety and online threat awareness |
+| [HR Compliance RAG Bot](https://github.com/rugvedi-patil/hr-compliance-ragbot) | Retrieval-augmented policy question answering |
+
+### Technical interests
+
+Defensive security · Digital forensics · Threat intelligence · AI security
+
+**Tools:** Python, JavaScript, TypeScript, FastAPI, Linux, Docker, Git
+
