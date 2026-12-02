@@ -1,4 +1,4 @@
-## Hey, I'm Rugvedi 👋
+## Hey, I'm Rugvedi 
 
 Cybersecurity graduate building practical tools for defensive security, digital forensics and AI security.
 
